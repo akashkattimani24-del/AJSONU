@@ -1,0 +1,7 @@
+cd ultramodern-ecommerce
+git init
+git branch -M main
+git add .
+git commit -m "Initial commit: UltraModern Ecommerce scaffold"
+git remote add origin https://github.com/YOUR_USERNAME/ultramodern-ecommerce.git
+git push -u origin main
